@@ -43,6 +43,7 @@ Inspired by [Awesome Synthetic Data](https://github.com/gretelai/awesome-synthet
 + [Datomize](https://www.datomize.com/): vendor of a synthetic data solution for the development, training and testing of AI/ML models, and applications.
 + [Diveplane](https://diveplane.com/geminai/): vendor of Geminai, a solution to generate synthetic ‘twin’ datasets with the same statistical properties as the original data.
 + [Facteus](https://www.facteus.com/mimic): vendor of Mimic™ a synthetic data engine to synthesize data assets that protect consumer privacy.
++ [FakeXLab](https://fakexlab.com/test-data-generator/): free fake data generator for QA testing with 51 countries, bulk CSV/JSON downloads and a free API.
 + [Gretel](https://gretel.ai/): vendor of a synthetic data generation library and APIs for developers and data practitioners.
 + [Hazy](https://hazy.com/): vendor of a synthetic data platform for financial institutions that want to conduct data analysis.
 + [Instill AI](https://instillai.com/): vendor of a solution for synthetic data generation leveraging Generative Adversarial Networks and differential privacy.
